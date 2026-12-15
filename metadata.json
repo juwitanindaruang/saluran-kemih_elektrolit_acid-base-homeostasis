@@ -1,0 +1,8 @@
+{
+  "name": "Hospital Lab Simulator – ATLM Edition",
+  "description": "Simulasi Rumah Sakit & Laboratorium Medis 3D interaktif untuk mahasiswa D3/D4 ATLM Institut Kesehatan Rajawali Bandung. Mencakup 50 kasus klinis (150 soal), Bank Soal & Modul Cairan-Elektrolit-Asam Basa, kontrol mobile & desktop, leaderboard, dan ekspor kode Luau Roblox Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

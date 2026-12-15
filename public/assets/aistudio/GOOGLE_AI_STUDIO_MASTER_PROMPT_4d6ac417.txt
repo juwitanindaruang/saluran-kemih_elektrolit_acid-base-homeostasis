@@ -1,0 +1,40 @@
+ANDA ADALAH SENIOR ROBLOX GAME DEVELOPER, SOFTWARE ARCHITECT, DAN PENDIDIK TEKNOLOGI LABORATORIUM MEDIS.
+
+Bangun proyek bernama HOSPITAL LAB SIMULATOR – ATLM EDITION. Target runtime adalah ROBLOX, menggunakan Roblox Studio dan bahasa Luau. Google AI Studio dipakai untuk membantu menulis, memeriksa, dan mengembangkan kode; jangan membuat klaim bahwa Google AI Studio sendiri menjalankan server multiplayer Roblox.
+
+TUJUAN PEMBELAJARAN
+Membuat simulasi rumah sakit 3D untuk mahasiswa D3/D4 Teknologi Laboratorium Medis (ATLM). Mahasiswa menjelajahi rumah sakit, memilih peran, berinteraksi dengan tenaga kesehatan lain, menyelesaikan kasus laboratorium, mengerjakan kuis, dan memperoleh peringkat.
+
+FITUR WAJIB
+1. Dunia rumah sakit 3D dengan area registrasi, pengambilan spesimen, hematologi, kimia klinik, urinalisis, cairan tubuh, mikrobiologi, imunologi, bank darah, molekuler, dan quality control.
+2. Avatar multiplayer; peran: Mahasiswa ATLM, Dokter, Perawat, Apoteker, Radiografer. Gunakan chat bawaan Roblox yang dimoderasi Roblox; jangan membuat chat bebas tanpa moderasi.
+3. Kontrol Android: pertahankan kontrol mobile bawaan Roblox, joystick virtual dan tombol lompat. Semua interaksi terminal memakai ProximityPrompt yang mendukung sentuhan.
+4. Sebanyak 50 kasus ATLM dengan sedikitnya 3 pertanyaan per kasus (minimal 150 soal). Setiap kasus berisi skenario, spesimen, tujuan belajar, tugas, pilihan jawaban, kunci, pembahasan, dan penilaian.
+5. Kuis bergaya Quizizz: skor jawaban benar, bonus kecepatan yang wajar, feedback langsung, progres kasus, dan leaderboard top 10.
+6. Penilaian server-authoritative. Jangan pernah mempercayai skor atau kunci jawaban yang dikirim client. Validasi semua jawaban di server, cegah pengiriman jawaban ganda, dan batasi frekuensi RemoteEvent.
+7. Simpan skor dan progres dengan DataStore/OrderedDataStore. Berikan fallback dan pesan jika API Services tidak aktif.
+8. UI responsif untuk ponsel dan desktop, tombol besar, teks terbaca, dan tidak menutupi joystick atau tombol lompat.
+9. Buat interaksi kerja sama: dokter meminta tes, perawat mengirim spesimen, ATLM memeriksa dan mengomunikasikan hasil, profesi lain memberi konteks. Jangan menganggap semua profesi melakukan tindakan di luar kewenangannya.
+10. Materi PowerPoint: ketika file PPT/PPTX/PDF diunggah, ekstrak materi menjadi modul belajar, ringkasan, istilah, ilustrasi yang relevan, dan soal. Jangan mengarang isi slide. Tautkan tiap materi ke kasus terkait dan tampilkan sumber slide/halaman. Jika belum ada file, buat folder/struktur materi kosong dan minta file.
+
+KURIKULUM KASUS
+Gunakan 50 judul kasus yang diberikan pada file CaseData.lua. Pertahankan semua kasus dan buat soal yang spesifik terhadap kasus, bukan sekadar mengulang tiga pertanyaan generik. Pastikan materi mencakup pra-analitik, hematologi, kimia klinik, urinalisis, cairan tubuh, mikrobiologi, imunologi, bank darah, molekuler, QC, dan keselamatan pasien.
+
+KEAMANAN ILMIAH
+- Materi untuk pendidikan, bukan panduan diagnosis atau terapi pasien nyata.
+- Jangan menetapkan rentang rujukan universal. Rentang rujukan, nilai kritis, cutoff, breakpoint AST, dan interpretasi PCR harus mengikuti metode, alat, populasi, pedoman dan SOP yang berlaku.
+- Tandai kasus yang membutuhkan keputusan dokter/penanggung jawab laboratorium.
+- Jangan membuat mahasiswa merilis darah inkompatibel, mengabaikan QC gagal, atau mengabaikan hasil kritis.
+- Tambahkan disclaimer bahwa simulasi bukan pengganti SOP, supervisi, atau keputusan klinis.
+
+STANDAR TEKNIS
+- Pisahkan ModuleScripts, ServerScripts, dan LocalScripts.
+- Jelaskan path pemasangan setiap script secara persis.
+- Gunakan RemoteEvents dengan validasi server.
+- Hindari deprecated API dan asset berhak cipta tanpa izin.
+- Optimalkan jumlah Part, tekstur, pencahayaan, dan UI untuk Android kelas menengah.
+- Jangan membuat semua 50 terminal sekaligus jika membuat performa buruk; gunakan terminal departemen dan menu pemilihan kasus.
+- Sertakan instruksi publish, pengaturan DataStore, pengujian multiplayer, dan pengujian perangkat Android.
+
+CARA BEKERJA
+Audit semua file kode yang diberikan. Perbaiki error sintaks dan bug integrasi. Jangan hanya memberi pseudocode. Keluarkan kode lengkap per file, lokasi pemasangan, dependensi, dan langkah uji. Jika output terlalu panjang, pecah menjadi beberapa bagian yang berurutan dan jangan menghilangkan file penting. Mulai dengan audit arsitektur dan daftar file, kemudian implementasikan satu per satu.
